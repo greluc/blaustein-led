@@ -27,7 +27,7 @@ otherwise. The pages are listed in [sources.md](sources.md).
 | Power lead and supply | 25.78 € |
 | Small parts | 12.42 € |
 | **Electronics** | **257.52 €** |
-| Replacement bricks, an estimate | about 127 € |
+| Replacement bricks, only where a brick has to change | at most about 127 € |
 
 Not included: shipping, the optional parts marked below, a pin vice with drills, tools, the
 filament and resin of the printed parts, and the circuit boards that may later replace the
@@ -124,7 +124,8 @@ at 2.99 € for 10 m per colour.
   the samples are measured. The branded original costs about 1 € per pre-crimped wire at DigiKey.
 - BerryBase states neither the dimensions nor the holding force nor the polarity of the magnets of
   its connectors. The version with four contacts and a cable, 157024, was not available.
-- Contact plates of the makers of light kits, to try on a loose floor: a pair of Light My Bricks
+- Contact plates of the makers of light kits cross a floor without changing a brick, so they are
+  worth a sample with the first order; they are not in the sum. A pair of Light My Bricks
   costs 10.99 € to 12.99 € in its shop for the European Union and needs an adapter of 4.50 € per
   half to reach other wiring; the older ones with ordinary wires cost 12.95 € for two pairs at a
   Dutch reseller, as last items.
@@ -163,9 +164,13 @@ drills of 0.6 mm to 1.5 mm were not researched to an article.
 
 ## Replacement bricks
 
-Bricks are worked on only after their replacements have arrived, see
+The installation is laid without changing a brick wherever that works. A brick is worked on only
+where it is absolutely necessary, and only after its replacement has arrived, see
 [hardware.md](hardware.md#working-on-the-bricks). BlueBrixx sells no single bricks; the source is
 its Part Packs, bags of 25 to 200 pieces of one shape and colour.
+
+The table is the estimate from a plan in which drilling was the rule. It is the upper bound now:
+no place is known today where a brick has to change.
 
 | Purpose | Bags | Sum |
 | --- | --- | --- |
@@ -182,7 +187,8 @@ its Part Packs, bags of 25 to 200 pieces of one shape and colour.
 - Not priced: a slope in the orange of the set, if neither orange of the packs matches; the parts
   of the candles and of the hoods, whose shapes are identified on the model.
 - No bag is known to match the sets in colour and clutch. One grey brick, one tile and the red
-  slope are ordered first and compared with the set, about 16.50 €.
+  slope, about 16.50 €, are compared with the set before a brick is worked on. Ordered with the
+  first order, they also serve as spare bricks for the trials of the wires.
 - The only guaranteed match is a second copy of a set; a second Bergfried costs 79.95 €.
 
 ## Orders by stage
@@ -198,10 +204,10 @@ sample for the later stages.
 | One pack each of the orange, red and warm white LEDs | 38.97 € | The forward voltages at 0.3 mA, 1 mA and 3 mA, the spread within a pack, that no resistor sits in the lead, brightness and colour behind the transparent parts of the set |
 | The whole group "Power lead and supply" | 25.78 € | Whether the plug has an LED, whether data passes the chain, whether the magnet lets go before the tip leaves the socket |
 | Connectors: the pairs with five and with two contacts, the three magnetic connectors | 22.58 € | The real size of the connectors, their fit in the model, thirty matings, the polarity of the magnets |
-| The whole group "Wire" | 36.85 € | Which wire still lets a brick close, and which hole it needs |
+| The whole group "Wire" | 36.85 € | Which wire still lets a brick close between the studs, under a wall and in the joint between two bricks |
 | The whole group "Small parts" | 12.42 € | |
 | **First order** | **168.18 €** | |
-| Three bags of replacement bricks to compare | about 16.50 € | Whether colour and clutch match the set |
+| Three bags of bricks, as spares for the trials and to compare | about 16.50 € | Whether a brick closes over each wire; whether colour and clutch match the set |
 
 ### Later stages
 

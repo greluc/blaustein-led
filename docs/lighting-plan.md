@@ -31,7 +31,7 @@ Taken by the owner on 2026-11-19.
 | Controller | The Raspberry Pi Pico 2 W, whose radio serves for updates and settings. The Pico 2 at hand is the test device |
 | Power | When all controllers are in place, one cable leaves the castle |
 | Driver stage | A buffer on 5 V for every channel; one wire per channel into a room, the resistor of each LED in the room |
-| Intervention | Bricks may be drilled, cut and glued where it serves the lighting, provided a replacement brick was ordered first. A part is printed only where a print is really worth it and the owner has approved that part. Approved are the carrier of a board, the mount of the socket of the power lead, the holder of an LED and the insert that blocks stray light. Nothing printed is visible |
+| Intervention | Without changing a brick wherever that works: wires run between the studs and through the openings of the model, LEDs sit under the transparent parts. A brick is drilled, cut or glued only where it is absolutely necessary, and only after its replacement has arrived. A part is printed only where a print is really worth it and the owner has approved that part. Approved are the carrier of a board, the mount of the socket of the power lead, the holder of an LED and the insert that blocks stray light. Nothing printed is visible |
 | Firmware | Rust is preferred. Reusing the existing firmware is no argument for or against a design; a new one may be written |
 | Skills, shops, budget | Through-hole soldering, no surface-mount work. Reichelt, BerryBase, Conrad, Völkner and Amazon; no orders shipped directly from China. No fixed budget |
 | Printers | A Prusa CORE One L and an Elegoo Saturn 4 Ultra 16K |
@@ -75,7 +75,7 @@ and the plan was reviewed against them. This is the result, decision by decision
 | The 3.3 V rail is regulated, so ripple does not show | **Wrong** | The regulator of the Pico 2 is a switching regulator that works in bursts at light load. The LEDs now run from the 5 V of the supply |
 | 40 mA in total, because the chip allows 50 mA | **Corrected** | 50 mA is the limit of the RP2040. The RP2350 allows 100 mA. With buffers the limit no longer matters |
 | The Pico 2 has eight ground pins | **Corrected** | Seven, and a separate analogue ground |
-| Nothing is drilled, cut or glued | **Changed by the owner** | Bricks may be worked on once replacement bricks are at hand. A drilled seat for each LED and drilled passages for the wires remove the largest open risk of the plan, the wire clamped under a wall |
+| Nothing is drilled, cut or glued | **Kept as the rule, loosened by the owner** | Wires and LEDs are laid without changing a brick wherever that works, as the makers of light kits do. Only where it is absolutely necessary a brick is drilled, cut or glued, once its replacement is at hand. The open risk of the rule stays: a wire that is clamped where a brick closes. That enamelled wire of 0.1 mm to 0.15 mm passes there without a visible gap is a deduction and is tried on spare bricks first |
 | Magnetic Micro-USB coupling | **Kept**, as an add-on to a flush socket | One maker specifies a magnetic cable for data. No independent test exists, so the tip sits in a normal socket that also takes an ordinary cable |
 | A Micro-USB to USB-C adapter of Joy-IT for a USB-C socket in the rock | **Dropped** | It has a USB-C plug and a Micro-USB socket, the wrong direction; the controller has Micro-USB, so no adapter is needed |
 | The 5.1 kΩ rule of USB-C, cited from a forum thread | **Confirmed**, from another source | The thread does not state it; an application note of Microchip does |
@@ -89,7 +89,7 @@ and the plan was reviewed against them. This is the result, decision by decision
 | Addressable LEDs are not worth it | **Kept**, with better reasons | A candle of 0.3 mA would be code 6 of 255. Newer types with 16 bits exist as bare chips only |
 | External PWM chips are not worth it | **Kept** | The common chip has 4096 steps at no more than 1526 Hz. A finer one with 16 bits exists, but its board is sold by none of the owner's shops |
 | The USB update needs only the reset interface | **Completed**, and the firmware confirmed | On Windows the device also needs a Microsoft OS 2.0 descriptor, and picotool finds it without options only under the vendor and product ID of the SDK. The `usb-update` feature has both, and its constants match the Pico SDK and picotool, see [Firmware](#firmware) |
-| Printed parts | **New, each with the owner's approval** | Printed parts that clamp are realistic after a calibration on the owner's printers and bricks, but they match neither the colour nor the clutch of the set, see [printed-parts.md](printed-parts.md). Four parts that do not exist as a brick are approved. A hole, a notch or a pocket goes into an original brick instead |
+| Printed parts | **New, each with the owner's approval** | Printed parts that clamp are realistic after a calibration on the owner's printers and bricks, but they match neither the colour nor the clutch of the set, see [printed-parts.md](printed-parts.md). Four parts that do not exist as a brick are approved; none of them changes a brick |
 | A light kit might exist | **Settled** | None exists for any of these sets. The parts of one kit maker were examined one by one; its contact plates for removable floors are the one part worth a test |
 
 ## Lighting concept
@@ -316,11 +316,10 @@ The research and the decisions add requirements the firmware does not meet yet:
 Each step has a checkpoint. First the bench, then one zone, then one stage after the other, so
 faults show before wires are built in.
 
-1. **First order.** The parts of [bill-of-materials.md](bill-of-materials.md) for stage 1, and two
-   or three bags of replacement bricks to compare with the set.
-   - Checkpoint: the forward voltage of every LED is measured at 0.3 mA, 1 mA and 3 mA. The
-     replacement bricks match the set in colour and clutch, or serve for hidden places and for
-     practice only.
+1. **First order.** The parts of [bill-of-materials.md](bill-of-materials.md) for stage 1, and
+   spare bricks for the trials: leftover parts of the sets, bricks of a set that is not built yet,
+   or three sample bags.
+   - Checkpoint: the forward voltage of every LED is measured at 0.3 mA, 1 mA and 3 mA.
 2. **Bench.** One buffer on a breadboard, one LED of every colour behind its resistor, driven by
    the Pico 2 at hand.
    - Checkpoint: the brightness fits in a darkened room and the resistor values are fixed. Amber
@@ -340,15 +339,18 @@ faults show before wires are built in.
 6. **Power lead.** Supply, magnetic lead, socket.
    - Checkpoint: detach and attach twenty times, the firmware starts every time. Then a run of
      24 hours.
-7. **Trial on spare bricks and printed parts.** Every operation on the bricks is tried on a spare
-   brick first. The calibration print of [printed-parts.md](printed-parts.md) comes before the
-   first approved printed part.
-   - Checkpoint: a drilled spare still clamps between two originals. A printed part clamps
-     slightly lighter than an original and sits flush; the mount of the socket stays in place
-     while the lead is attached and detached twenty times.
-8. **Stage 1 in the model.** Base castle and Bergfried.
+7. **Trial of the laying.** On spare bricks, with every wire of the plan: between the studs under a
+   brick, under the wall of a brick and through the joint between two bricks; and an LED under
+   each kind of transparent part of the fires. The calibration print of
+   [printed-parts.md](printed-parts.md) comes before the first approved printed part.
+   - Checkpoint: the bricks close without a visible gap over every wire that is to be laid that
+     way. A printed part clamps slightly lighter than an original and sits flush; the mount of the
+     socket stays in place while the lead is attached and detached twenty times.
+8. **Stage 1 in the model.** Base castle and Bergfried, laid without changing a brick. A place
+   where that fails is noted first; a brick is worked on only there, after its replacement has
+   arrived and the operation was tried on a spare.
    - Checkpoint: the floors and the keep come off, no brick stands proud, no wire is visible. The
-     picture is tuned in the dark.
+     picture is tuned in the dark. Every brick that was changed is listed with the reason.
 9. **Stages 2 to 7.** For each expansion: read its removal steps, order its parts, wire it while it
    is built, test it on its own, then join it.
    - Checkpoint per stage: everything of the earlier stages still works after the rebuild.
@@ -365,7 +367,9 @@ What no source could settle is listed with what was tried under
 - The forward voltage of the LEDs at the planned currents, and their colour on the model.
 - Whether an update over the radio works on the Pico 2 W, and what its radio draws.
 - Whether the board of zone 1 fits the chamber under the terrace.
-- Whether the replacement bricks match the set.
+- Which wire lets a brick close between the studs, under a wall and in a joint, and which places
+  cannot be wired without changing a brick.
+- Whether the replacement bricks match the set, for the places where a brick has to change.
 - Whether the approved printed parts clamp well enough on the bricks of this set.
 - How a controller knows its channel table, once there are several.
 - Whether data passes the magnetic coupling.

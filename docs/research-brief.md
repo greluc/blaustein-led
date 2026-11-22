@@ -23,9 +23,10 @@ The brief was carried out on 2026-11-19. It stays in the repository as the recor
 
 While the brief was carried out, the owner changed three of its fixed constraints, and the plan
 follows the new ones: the controllers are several Raspberry Pi Pico 2 W inside the castle instead
-of one Pico 2 in the rock base; bricks may be drilled, cut and glued once replacement bricks are at
-hand, and a part is printed only where it is really worth it and the owner has approved it; and
-the lighting is built in stages, starting with the base castle and the Bergfried.
+of one Pico 2 in the rock base; the installation is laid without changing a brick wherever that
+works, a brick may be drilled, cut or glued only where it is absolutely necessary and once its
+replacement is at hand, and a part is printed only where it is really worth it and the owner has
+approved it; and the lighting is built in stages, starting with the base castle and the Bergfried.
 
 Open after this session: the first order and the bench test, an update over the radio, the
 firmware support for several controllers, a layout and later a circuit board for the board of a

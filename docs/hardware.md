@@ -227,7 +227,7 @@ carries two contacts, 5 V and ground.
 | --- | --- | --- |
 | Outlet of a board | The socket half of a 1.25 mm wire-to-wire pair, its leads soldered to the board | Plugging happens between two cables in free space |
 | A unit that an instruction lifts off, such as the keep or the wooden yard | The same pair, with 3 cm to 5 cm of slack | Pulled apart by hand before the unit is lifted |
-| A floor that lifts off often | A magnetic connector with spring contacts, two to four contacts at 2.54 mm pitch, in a seat cut into an original brick | Lets go by itself. The magnet supplies the contact force, which matters on a floor that lies loose: four plain spring pins of 1.5 N would lift a floor lighter than about 610 g |
+| A floor that lifts off often | A magnetic connector with spring contacts, two to four contacts at 2.54 mm pitch, in a seat made by leaving out or swapping bricks; or contact plates that clamp on studs. A pocket is cut into a brick only if neither finds room | Lets go by itself. The magnet supplies the contact force, which matters on a floor that lies loose: four plain spring pins of 1.5 N would lift a floor lighter than about 610 g |
 | A 5 V branch between two zones | A pair with two contacts | The diode at the far end makes a reversed plug harmless |
 | Distribution strip in a room | A piece of perfboard | The trunk ends here; the resistors of the LEDs and their wires start here |
 
@@ -259,25 +259,74 @@ its board when its stage comes.
 
 ## Working on the bricks
 
-Where a brick has to change for the lighting, the owner set these rules:
+The owner's rules, in this order:
 
-1. **The original brick is worked on.** It may be drilled, cut and glued where it serves the
-   lighting, on one condition: a replacement brick is ordered first. The replacement of a brick
-   that cannot be seen need not match in colour, only in shape and clutch.
-2. **A part is printed only where a print is really worth it, and only with the owner's approval
+1. **Without changing a brick, wherever that works.** Wires run between the studs, through the
+   openings the model has and, as enamelled wire, through the joints between bricks. LEDs sit
+   under or behind the transparent parts. A joint that comes apart is crossed by a plug in free
+   space or by contacts that clamp on studs. The makers of light kits that were examined work
+   this way: they lay their cables between the studs of a finished model, see
+   [Laying without changing a brick](#laying-without-changing-a-brick).
+2. **A brick is drilled, cut or glued only where it is absolutely necessary:** where no such way
+   exists, or where it was tried on the model and failed. Then the original is worked on, and
+   only after a replacement brick has arrived. The replacement of a brick that cannot be seen need
+   not match in colour, only in shape and clutch.
+3. **A part is printed only where a print is really worth it, and only with the owner's approval
    for that part.** Approved are four parts that do not exist as a brick: the carrier of a board,
    the mount of the socket of the power lead, the holder of an LED and the insert that blocks
-   stray light, see [printed-parts.md](printed-parts.md).
-3. **Everything else is done with bought bricks.** A hole, a notch or a pocket goes into an
-   original that has a replacement. Where a print looks more sensible for something else, it is
-   put to the owner with its reason first; nothing is designed or printed before the approval.
+   stray light, see [printed-parts.md](printed-parts.md). Where a print looks more sensible for
+   something else, it is put to the owner with its reason first; nothing is designed or printed
+   before the approval.
 4. **Nothing printed is visible.** A print matches neither the colour nor the gloss of the set.
 
 A part counts as visible when any face of it shows in the finished model, from outside or in a
 room that opens. In doubt it is visible. Which places are hidden is decided on the model; the
 instructions do not show it reliably.
 
+### Laying without changing a brick
+
+| Task | Way | Limit |
+| --- | --- | --- |
+| A wire along a floor or a wall top | Between the rows of studs, with the bricks, plates and tiles of the model on top | A brick is never forced onto a wire |
+| A wire out from under a brick | Enamelled wire of 0.15 mm under the wall of the brick, or up through the joint of 0.2 mm between two neighbouring bricks | A thicker wire lifts the wall by its own thickness. No source measured the limit; kit makers report stranded wire of about 0.4 mm as working |
+| A wire through a wall | Through a window, an arrow slit or a door arch. Where the wall has no opening, enamelled wire through a joint between two bricks | Enamelled wire copes with being clamped, not with a pull |
+| A wire between floors and units | The well shaft, the tower shafts, the pillar of the Saalbau, the joist bays and the gap between the bases, see [model.md](model.md) | Whether the tower shafts and the pillar are open all the way is not established |
+| An LED at a fire or a candle | Under or behind the transparent part, its enamelled wires led out between the studs. Removable putty or a printed holder keeps it in place | Whether an LED fits under each transparent part of the set shows on the model |
+| A unit that an instruction lifts off | A wire-to-wire pair with slack, pulled apart by hand | |
+| A floor that lifts off often | A seat for the connector made by leaving out or swapping bricks, such as the tile on a wall top; or the contact plates of the makers of light kits, which replace a tile and clamp on studs | The plates carry two contacts each and state no rating |
+| Room for a board | Leaving out hidden bricks. A printed carrier holds the board | The base carries the rock panels and the foundation of the keep; which bricks are free shows on the model |
+| The socket of the power lead | A printed mount holds the flange of the socket, whose screw holes are 30 mm apart, behind an opening that original bricks frame | The mount takes a push and a pull whenever the lead is attached or detached, so it anchors on a wide field of studs |
+
+- The open risk of this way is a wire that is clamped where a brick closes. That enamelled wire of
+  0.1 mm to 0.15 mm passes under a wall without a visible gap is a deduction from the geometry.
+  It is tried on spare bricks with every wire of the plan before a wire goes into the model.
+- A wire that keeps a brick from closing gets another route first. A hole is the last step.
+
+### Where a brick has to change
+
+Only where the ways above do not work. Which places these are shows on the model; none is known
+today. Expected candidates are a trunk of several wires that has to cross a wall without an
+opening, a fire whose transparent parts leave no room for an LED, and a floor connector that
+finds no seat between the bricks.
+
+| Measure | How | Risk |
+| --- | --- | --- |
+| A seat for an LED | A hole of 1.2 mm to 1.5 mm through the part that carries a fire or a candle, so the LED sits under or behind the transparent part | Small. The carriers are cheap bricks |
+| A passage for wires | A hole of 1 mm: through the centre of a stud from inside, where the dimple of the mould centres the drill; through a side wall midway between two studs; through a plate between its tubes. Never through a tube, a pin or a wall at a stud, which are the surfaces that clamp. Several wires get a hole each, or a notch in a hidden brick | A drill that wanders or breaks; a misplaced hole |
+| A seat for a floor connector | A pocket cut into a brick at the top of a wall and into the part above it, so a bought magnetic pair sits flush | Medium. The pocket cuts into walls that clamp, and the connector must let go with less force than its brick clamps |
+| Glue | Only to lock an LED in its seat where putty does not hold. A glue that washes off where a weak hold is enough; clear epoxy for an LED potted into a spare brick | Solvent cement marks the plastic. Cyanoacrylate fogs transparent parts and cannot be removed without attacking the plastic, so it stays away from the fires and the windows |
+
+- **Tools.** A pin vice with sharp steel drills of 0.6 mm to 1.5 mm, a needle for the centre mark,
+  the brick clamped or pressed onto a plate. A rotary tool melts the plastic at its usual speeds.
+- **Every operation is tried on a spare first,** and the spare is pressed back between two
+  originals to see whether it still clamps.
+- Documented failures of others are wandering and broken drills, melting at high speed and holes in
+  the wrong place. Whitening and cracks around a hole were not described anywhere.
+- **A printed part goes in only after the calibration** of [printed-parts.md](printed-parts.md).
+
 ### Replacement bricks first
+
+A replacement is ordered only for a brick that really has to be worked on.
 
 - BlueBrixx sells no single bricks. Its spare-part service replaces missing and defective parts
   against the invoice and orders each from the maker, with three to eight weeks of delivery; a brick
@@ -299,47 +348,28 @@ instructions do not show it reliably.
   sale. A brick that neither a bag nor a second copy supplies is not worked on without asking the
   owner.
 
-### What is done, in the order of its benefit
-
-| Measure | How | Risk |
-| --- | --- | --- |
-| A seat for each LED | A hole of 1.2 mm to 1.5 mm through the part that carries a fire or a candle, so the LED sits under or behind the transparent part. A printed holder carries an LED that has no brick to sit in | Small. The carriers are cheap bricks |
-| Passages for wires | A hole of 1 mm: through the centre of a stud from inside, where the dimple of the mould centres the drill; through a side wall midway between two studs; through a plate between its tubes. Never through a tube, a pin or a wall at a stud, which are the surfaces that clamp. Several wires get a hole each, or a notch in a hidden brick | A drill that wanders or breaks; a misplaced hole |
-| A seat for a floor connector | A pocket cut into a brick at the top of a wall and into the part above it, so a bought magnetic pair sits flush | Medium. The pocket cuts into walls that clamp, and the connector must let go with less force than its brick clamps |
-| Glue | Only to lock an LED in its seat. A glue that washes off where a weak hold is enough; clear epoxy for an LED potted into a spare brick | Solvent cement marks the plastic. Cyanoacrylate fogs transparent parts and cannot be removed without attacking the plastic, so it stays away from the fires and the windows |
-| Room for a board | Leaving out hidden bricks, not cutting the base. A printed carrier holds the board | The base carries the rock panels and the foundation of the keep; which bricks are free shows on the model |
-| A hold for the socket of the power lead | A printed mount holds the flange of the socket, whose screw holes are 30 mm apart, behind an opening that original bricks frame | The mount takes a push and a pull whenever the lead is attached or detached, so it anchors on a wide field of studs |
-
-- **Tools.** A pin vice with sharp steel drills of 0.6 mm to 1.5 mm, a needle for the centre mark,
-  the brick clamped or pressed onto a plate. A rotary tool melts the plastic at its usual speeds.
-- **Every operation is tried on a spare first,** and the spare is pressed back between two
-  originals to see whether it still clamps.
-- **A printed part goes in only after the calibration** of [printed-parts.md](printed-parts.md).
-- Documented failures of others are wandering and broken drills, melting at high speed and holes in
-  the wrong place. Whitening and cracks around a hole were not described anywhere.
-
 ## Installation
 
 ### Wires
 
 | Wire | Outer diameter | Where |
 | --- | --- | --- |
-| Enamelled copper wire of the pre-wired LEDs, 0.15 mm | 0.16 mm | From the LED to the nearest strip or passage. The only wire that may pass under the wall of a brick without a hole |
-| Stranded micro cable, 0.014 mm² | About 0.28 mm | The runs inside a zone, through the passages in the bricks and between the studs |
-| Leads of the connectors, 28 gauge, and stranded trunk wire | Up to about 1 mm | Trunks and the 5 V branches, in shafts, bays and the base |
+| Enamelled copper wire of the pre-wired LEDs, 0.15 mm | 0.16 mm | From the LED to the nearest strip. The only wire that passes under the wall of a brick and through a joint between two bricks |
+| Stranded micro cable, 0.014 mm² | About 0.28 mm | The runs inside a zone, between the studs and through the openings of the model. Under a wall only if the trial on spare bricks shows that the brick still closes |
+| Leads of the connectors, 28 gauge, and stranded trunk wire | Up to about 1 mm | Trunks and the 5 V branches, in shafts, bays and the base, never between two bricks |
 
 - Enamelled wire copes with bending but not with a pull. It is fixed near the LED and near the
   strip, and it never bridges a joint that moves.
-- A wire lies between the studs or in a passage, never across a stud. A brick is never forced onto
-  a wire.
+- A wire lies between the studs, never across a stud. A brick is never forced onto a wire.
 - The ground of a room runs through its trunk, not through enamelled wire.
 
 ### Routes
 
 1. Vertically in the well shaft, the tower shafts, the pillar of the Saalbau and the joist bays
    under the floors, see [model.md](model.md).
-2. Through walls by windows, arrow slits and door arches, and otherwise through a hole of 1 mm
-   drilled into a brick, a hidden one where there is a choice.
+2. Through walls by windows, arrow slits and door arches. Where a wall has no opening, enamelled
+   wire passes through a joint between two bricks. A hole of 1 mm is drilled only where neither
+   works, into a hidden brick where there is a choice.
 3. The sets that are still to be built get their wires while they are built. A documented build
    that did so hid its wires better than one wired afterwards.
 

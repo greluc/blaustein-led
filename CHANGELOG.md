@@ -57,8 +57,9 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   - `docs/hardware.md`: one Raspberry Pi Pico 2 W per zone of neighbouring sets, three for the
     castle; a driver stage of 74HCT541 buffers on 5 V with one wire per channel and the resistor
     of each LED in its room; a single power lead with fused 5 V branches between the controllers;
-    keyed connectors; the rules for working on the bricks (an original is drilled, cut or glued
-    once a replacement brick is at hand; a part is printed only where it is really worth it and
+    keyed connectors; the rules for the bricks (wires and LEDs are laid without changing a brick
+    wherever that works; a brick is drilled, cut or glued only where it is absolutely necessary
+    and once its replacement is at hand; a part is printed only where it is really worth it and
     the owner has approved it); and the installation rules.
   - `docs/bill-of-materials.md`: every part with retailer, article and price, the replacement
     bricks, and the orders by stage.

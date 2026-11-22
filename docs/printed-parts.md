@@ -38,18 +38,20 @@ where a print is really worth it, and the owner approves each printed part befor
 | Mount of the socket of the power lead | **Approved** |
 | Holder for an LED | **Approved** |
 | Insert that blocks stray light | **Approved** |
-| Brick with a pocket for a floor connector | Not approved. The pocket is cut into an original |
-| Brick or plate with a hole or a duct for wires | Not approved. A hole of 1 mm per wire in an original, or a notch in a hidden one |
-| Carrier of a fire or a candle with a seat for the LED | Not approved. The original carrier is drilled |
+| Brick with a pocket for a floor connector | Not approved. The connector sits in a seat made by leaving out or swapping bricks, or contact plates are used |
+| Brick or plate with a hole or a duct for wires | Not approved. The wires run between the studs and through the openings of the model |
+| Carrier of a fire or a candle with a seat for the LED | Not approved. The LED sits under or behind the transparent part |
 | Strain relief for the lead | Not approved. A cable tie through a Technic brick |
 | A plain standard brick | Not printed. It is bought |
 
-- The four approved parts do not exist as a brick.
+- The four approved parts do not exist as a brick, and none of them changes a brick.
+- Where one of the ways in the right column fails, a brick is drilled or cut only as the last step,
+  see [hardware.md](hardware.md#where-a-brick-has-to-change).
 - A further part is put to the owner with its reason first. Nothing is designed or printed before
   the approval.
 - Every printed part stays out of sight, because the owner's printers do not reach the colours of
   the set, see [Colour](#colour).
-- Every brick that is worked on instead has a replacement at hand first, see
+- A brick that has to be worked on has a replacement at hand first, see
   [hardware.md](hardware.md#replacement-bricks-first).
 
 ### What speaks against a print
